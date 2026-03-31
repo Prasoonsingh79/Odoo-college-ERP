@@ -1,0 +1,21 @@
+<odoo>
+
+    <!-- ROOT APP MENU -->
+    <menuitem id="menu_school_root"
+          name="GF School"
+          sequence="1"
+          web_icon="gf_school,static/description/icon.png"
+          groups="base.group_user"/>
+
+    <!-- STUDENT MENU -->
+<menuitem id="menu_student"
+          name="Students"
+          parent="menu_school_root"
+          action="action_student"/>
+
+<menuitem id="menu_course"
+          name="Courses"
+          parent="menu_school_root"
+          action="action_course"/>
+
+</odoo>
